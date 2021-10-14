@@ -1,7 +1,7 @@
 ### [Home]()
 --------------
 ### Inception
-* [Listado de historia de usuarios](historias-usuario)
+* [Backlog](backlog)
 --------------
 ### Sprint 1
 --------------
