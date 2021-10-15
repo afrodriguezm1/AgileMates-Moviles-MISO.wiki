@@ -20,4 +20,4 @@
 * El canal de comunicacion Slack
 * La reuniones se realizaran por Zoom
 * Reunión de 6 a 7 pm todos los lunes con el fin de planear la semana, si el lunes es festivo se realizará la reunión el martes. 
-* Reunión el viernes a las 6 PM para coordinar la entrega.
+* Reunión los viernes a las 6 PM para coordinar las entregas.
