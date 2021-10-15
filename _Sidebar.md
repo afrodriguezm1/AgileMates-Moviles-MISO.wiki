@@ -1,7 +1,7 @@
 ### [Home]()
 --------------
 ### Inception
-* [backlog](backlog)
+* [Backlog](backlog)
 --------------
 ### Sprint 1
 --------------
