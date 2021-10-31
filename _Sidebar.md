@@ -6,7 +6,7 @@
 * [Retrospectiva](files/retrospectiva.jpg)
 --------------
 ### Sprint 1
-* [Diseño arquitectonico](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EQHpZYWpVENGnksmwcJsqRsBzT1bPmKKaDjdRLsYDGr1yQ?e=gNuU4A)
+* [Diseño arquitectonico](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EQHpZYWpVENGnksmwcJsqRsBzT1bPmKKaDjdRLsYDGr1yQ?e=LMqa2S)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EX4_p3jcFIZNhxZoBlDHOPIBbPoqQsz3NLjeTKXYHWTZ5Q?e=j29DCV)
 * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/f_batioja_uniandes_edu_co/EZWKtrwBxMRBp9UDSOuA92cBU-y7aNCStbpwTRRcW21ozw?e=AfwPgf)
 --------------
