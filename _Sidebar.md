@@ -13,6 +13,6 @@
 ### Sprint 2
 * [Diseño arquitectonico](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EZulXZjdCVhDtvlIiSlOl2sBFIjspruJ4XacjPPqlQVsUw?e=c2UVRQ)(Pendiente)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/ETH5Uuhr221JtByJngH6LjABwnYmBH77GY5ll6NYiOOnrA?e=fIdK85)
-* [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/f_batioja_uniandes_edu_co/EW2SipKdXPtGoBhcA1WDeDIBg_DuyOufiCWGlbSIPAELnA?e=NmcvWd)
+* [Pruebas](Pruebas-Sprint-2)
 --------------
 ### Sprint 3
