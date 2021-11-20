@@ -21,7 +21,7 @@ La descripción de los escenarios de pruebas se encuentraen el [plan de pruebas]
 
 ## Pruebas monkey
 |  Dispositivo | Tipo  | API |Resultado | Reporte |
-| ------------ | ------------ | ------------ | ------------ | ------------ |------------ |
+| ------------ | ------------ | ------------ | ------------ | ------------ |
 | Nexus 5    | Virtual  | 21 |Fallo | (issue-68)[https://github.com/afrodriguezm1/AgileMates-Moviles-MISO/issues/68]|
 | Nexus 5    | Virtual  | 22 |Ok    | N/A|
 | Nexus 5    | Virtual  | 23 |Fallo | (issue-67)[https://github.com/afrodriguezm1/AgileMates-Moviles-MISO/issues/67] |
