@@ -19,7 +19,7 @@ La descripción de los escenarios de pruebas se encuentraen el [plan de pruebas]
 |  Pixel Api 29 | ok  | ok  | ok  | ok  | ok  | [video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_batioja_uniandes_edu_co/EduXHI4wh25Nh7oE2RFH8FsBsmSe5QcfQN0m4Kv4Vvpwyg?e=9piEqm) / [Imagen Resultado](https://uniandes-my.sharepoint.com/:i:/g/personal/f_batioja_uniandes_edu_co/EdVzDHeKs-5OqKI1Dztfr80B4hoa10uvGURZ1XeA7CgAVQ?e=TdVOXf)  |
 |  Pixel 2 Api30 | ok  | ok  | ok  | ok  | ok  | [video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_batioja_uniandes_edu_co/EaD44V36-6dHueg0pAK9eRgBD5EwF4PMAcqwX113bEe2cA?e=M3V9oe) / [Imagen Resultado](https://uniandes-my.sharepoint.com/:i:/g/personal/f_batioja_uniandes_edu_co/EUVFHb8VbA9GkvnZAS7cp6oBY_zflpVcduate_x4OKNnvQ?e=t4yaHl)  |
 
-## Pruebas monkey
+## Pruebas ripper - TestLab
 |  Dispositivo | Tipo  | API |Resultado | Reporte |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
 | Nexus 5    | Virtual  | 21 |Fallo | [issue-68](https://github.com/afrodriguezm1/AgileMates-Moviles-MISO/issues/68)|
