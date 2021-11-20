@@ -14,5 +14,6 @@
 * [Diseño arquitectonico](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EZulXZjdCVhDtvlIiSlOl2sBFIjspruJ4XacjPPqlQVsUw?e=c2UVRQ)(Pendiente)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/ETH5Uuhr221JtByJngH6LjABwnYmBH77GY5ll6NYiOOnrA?e=fIdK85)
 * [Pruebas](Pruebas-Sprint-2)
+* [Micro optimizaciones](https://uniandes-my.sharepoint.com/:w:/g/personal/s_ocampor_uniandes_edu_co/ES_EGSAzc2NBnQtZFMG_9O8Bj8wMncM1Bt00lB6TCWIj4g?e=aM4IKY)
 --------------
 ### Sprint 3
