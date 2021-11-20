@@ -11,6 +11,7 @@
 * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/f_batioja_uniandes_edu_co/EZWKtrwBxMRBp9UDSOuA92cBU-y7aNCStbpwTRRcW21ozw?e=AfwPgf)
 --------------
 ### Sprint 2
+* [Video planeación](https://drive.google.com/file/d/110J2kE2Z4ZJe_rVQmJNaTCohZtFnWCNc/view?usp=sharing)
 * [Diseño arquitectonico](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EZulXZjdCVhDtvlIiSlOl2sBFIjspruJ4XacjPPqlQVsUw?e=c2UVRQ)(Pendiente)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/f_batioja_uniandes_edu_co/ETTmTuFHqP9Nr2PBXdr7BhEBCDeT7obL2ADbOurT46K3Uw?e=gqOJtf)
 * [Pruebas](Pruebas-Sprint-2)
