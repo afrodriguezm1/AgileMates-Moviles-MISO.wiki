@@ -18,6 +18,7 @@
 * [Micro optimizaciones](https://uniandes-my.sharepoint.com/:b:/g/personal/s_ocampor_uniandes_edu_co/EQ5kZQt7tdJLhx1apWtLvFYBjlFBI_VSwcA8fiDcvXsQeA?e=F3v1rO)
 --------------
 ### Sprint 3
+* [Burndown chart](https://uniandes-my.sharepoint.com/:b:/r/personal/f_batioja_uniandes_edu_co/Documents/Moviles/Sprint%203/VELOCIDAD%20DEL%20EQUIPO.pdf?csf=1&web=1&e=QEqGaJ)
 * [Diseño arquitectonico](https://uniandes-my.sharepoint.com/:b:/r/personal/f_batioja_uniandes_edu_co/Documents/Moviles/Sprint%203/Arquitectura.pdf?csf=1&web=1&e=StDUCb)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EdqzpQf0Dt1IlpY7qKdupikBIoXWDakFjWvMamh8KLtttA?e=AuFmHF)
 * [Pruebas](Pruebas-Sprint-3)
