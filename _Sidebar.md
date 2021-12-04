@@ -22,4 +22,4 @@
 * [Diseño arquitectonico](https://uniandes-my.sharepoint.com/:b:/r/personal/f_batioja_uniandes_edu_co/Documents/Moviles/Sprint%203/Arquitectura.pdf?csf=1&web=1&e=StDUCb)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EdqzpQf0Dt1IlpY7qKdupikBIoXWDakFjWvMamh8KLtttA?e=AuFmHF)
 * [Pruebas](Pruebas-Sprint-3)
-* [Micro optimizaciones](https://uniandes-my.sharepoint.com/:b:/g/personal/s_ocampor_uniandes_edu_co/Ec6HvozeSKhKuRh8SRcwFSABTtkH0TZr0bTQsCNFtrlTSA?e=PzMW2n)
+* [Micro optimizaciones y accesibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/s_ocampor_uniandes_edu_co/Ec6HvozeSKhKuRh8SRcwFSABTtkH0TZr0bTQsCNFtrlTSA?e=PzMW2n)
