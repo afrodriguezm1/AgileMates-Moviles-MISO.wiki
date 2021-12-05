@@ -41,6 +41,3 @@ La descripción de los escenarios de pruebas se encuentraen el [plan de pruebas]
 ![Dispositivos fisicos](https://user-images.githubusercontent.com/42419134/144527715-4ace7b61-f739-40db-b3a6-7b4ba1c25552.png)
 ### Dispositivos virtuales
 ![Dispositivos virtuales](https://user-images.githubusercontent.com/42419134/144528525-0c800395-8cf8-4063-b72c-091e278d3b42.png)
-
-## Pruebas de desempeño
-[PerfilamientoSprint2.pdf](https://github.com/afrodriguezm1/AgileMates-Moviles-MISO/files/7576871/PerfilamientoSprint2.pdf)
