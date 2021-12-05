@@ -4,7 +4,7 @@
 | Dispositivo  | Ver detalle de álbumes  | Consultar artistas |  Ver detalle de artistas | Asociar track al album | Consultar coleccionistas | Ver detalle coleccionista |
 | ------------ | ------------ | ------------ | ------------ | - | - | - | 
 | Xiaomi Mi 9T Pro  | Ok  | Ok  | Ok  | Ok | Ok | Ok |
-| - | - | - | - |
+| Moto g30 | Ok  | Ok  | Ok  | Ok | Ok | Ok |
 
 La descripción de los escenarios de pruebas se encuentraen el [plan de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/f_batioja_uniandes_edu_co/EdqzpQf0Dt1IlpY7qKdupikBckQabh2Yv0EJuYCkj9qfNA?email=af.rodriguezm1%40uniandes.edu.co&e=SImSI4).
 
