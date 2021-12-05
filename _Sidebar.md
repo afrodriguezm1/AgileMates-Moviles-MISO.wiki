@@ -23,3 +23,4 @@
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/f_batioja_uniandes_edu_co/EUpHwWg92SZIoFaRqFw8P2oBskdFcBcNF4s5Nbw6WJIHRg?e=43evWl)
 * [Pruebas](Pruebas-Sprint-3)
 * [Micro optimizaciones y accesibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/s_ocampor_uniandes_edu_co/Ec6HvozeSKhKuRh8SRcwFSABTtkH0TZr0bTQsCNFtrlTSA?e=PzMW2n)
+* [Perfilamiento](https://uniandes-my.sharepoint.com/:b:/r/personal/f_batioja_uniandes_edu_co/Documents/Moviles/Sprint%203/PerfilamientoSprint3.pdf?csf=1&web=1&e=n6RExI)
